@@ -137,8 +137,15 @@ Check the following
 3. WaypointGraph script on a manager
 4. AICharacter assigned a start and goal
 ### Output:
-
-
+```
+<img width="1527" height="953" alt="image" src="https://github.com/user-attachments/assets/170a9186-fdbc-48b3-961a-835fbc61b79d" />
+```
+```
+<img width="1480" height="937" alt="image" src="https://github.com/user-attachments/assets/ed198e8d-6721-4b6e-97f7-eb09e198067d" />
+```
+```
+<img width="1495" height="957" alt="image" src="https://github.com/user-attachments/assets/af7f41d8-2c70-4dc8-ae74-39deed4faa6c" />
+```
 
 
 
