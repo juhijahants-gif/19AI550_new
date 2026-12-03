@@ -416,41 +416,40 @@ public class RestartGame : MonoBehaviour
 The Neon Survivor 3D game runs successfully with the following features:
 
 - Player movement and jumping.
-```
+
 <img width="925" height="1010" alt="image" src="https://github.com/user-attachments/assets/55626e14-6af7-4d2b-ba50-a36f21b9da66" />
 
 <img width="923" height="1021" alt="image" src="https://github.com/user-attachments/assets/1e5d2417-90b0-4cf3-aa79-d3958d101981" />
 
-```
+
 - Enemy chasing using Rule-Based AI.
-```
+
 <img width="920" height="871" alt="image" src="https://github.com/user-attachments/assets/85bd0aaf-49d7-4658-9222-22feb5265113" />
 
-```
+
 - Obstacle detection and avoidance.
-```
+
 <img width="885" height="825" alt="image" src="https://github.com/user-attachments/assets/e908b625-be57-4cea-85d4-224dbc94fd25" />
 
-```
 - Player health and damage system.
-```
+
 <img width="825" height="845" alt="image" src="https://github.com/user-attachments/assets/b816f4e2-6ca1-4b29-97e7-0374d6c14c5a" />
 
-```
+
 
 - Coin collection and score tracking.
- ```
+
  <img width="825" height="845" alt="image" src="https://github.com/user-attachments/assets/98a63610-c224-4375-8b27-5ca19c212880" />
 
- ```
+
 - Win and Game Over screens.
-```
+
 <img width="933" height="886" alt="image" src="https://github.com/user-attachments/assets/f251614d-d534-47b3-9a48-8f2981009bfb" />
-```
+
 - Restart functionality.
-```
+
 <img width="837" height="865" alt="image" src="https://github.com/user-attachments/assets/dfd227ac-dbea-41b4-a198-c26894da3a5c" />
-```
+
 
 ## RESULT
 Thus, the **Neon Survivor 3D game** was implemented successfully using Unity and C# with Rule-Based AI and obstacle avoidance.
